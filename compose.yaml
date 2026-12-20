@@ -1,0 +1,16 @@
+services:
+  evaliq:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      - EVALIQ_TOKENS
+      - EVALIQ_DB=/app/state/evaliq.db
+    volumes:
+      - evaliq-state:/app/state
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+volumes:
+  evaliq-state:

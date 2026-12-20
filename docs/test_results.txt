@@ -1,0 +1,25 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_auth_tenant_roles (test_evaliq.API.test_auth_tenant_roles) ... ok
+test_complete_review_workflow (test_evaliq.API.test_complete_review_workflow) ... ok
+test_external_off (test_evaliq.API.test_external_off) ... ok
+test_judge_error_fail_closed (test_evaliq.API.test_judge_error_fail_closed) ... ok
+test_payload_bound (test_evaliq.API.test_payload_bound) ... ok
+test_performance_and_unknown_case (test_evaliq.API.test_performance_and_unknown_case) ... ok
+test_persistence (test_evaliq.API.test_persistence) ... ok
+test_regression_and_release_blocked (test_evaliq.API.test_regression_and_release_blocked) ... ok
+test_schema_and_dashboard (test_evaliq.API.test_schema_and_dashboard) ... ok
+test_version_and_baseline (test_evaliq.API.test_version_and_baseline) ... ok
+test_budget (test_evaliq.Core.test_budget) ... ok
+test_external_disabled (test_evaliq.Core.test_external_disabled) ... ok
+test_judge_validation (test_evaliq.Core.test_judge_validation) ... ok
+test_missing_duplicate (test_evaliq.Core.test_missing_duplicate) ... ok
+test_mock_judge (test_evaliq.Core.test_mock_judge) ... ok
+test_regression (test_evaliq.Core.test_regression) ... ok
+test_rules (test_evaliq.Core.test_rules) ... ok
+test_safety_and_tool (test_evaliq.Core.test_safety_and_tool) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.365s
+
+OK
